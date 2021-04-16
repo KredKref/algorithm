@@ -88,7 +88,7 @@ static double  elimination(double * arr, int n){
     }
 }
 
-int main(){
+int main8(){
     int N = 4;
     srand(time(0));
     double  * arr = calloc(N *(N+1), sizeof(double));

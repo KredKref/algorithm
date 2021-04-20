@@ -15,7 +15,7 @@ static double randomDouble(double *r){
     double u = 17.0; //随意数
     double v = 139.0; //随意数
     double temp1 = u * (*r) + v;
-    int temp2 = temp1 / base;//商
+    double temp2 = temp1 / base;//商
     double temp3 = temp1 - temp2 * base;//得到temp1对base的余数
     *r = temp3;//修改种子数
     return temp3 / base;//返回

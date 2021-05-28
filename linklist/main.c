@@ -3,7 +3,7 @@
 //
 #include "stdio.h"
 #include "double_link_list.h"
-int main(){
+int main_linklist(){
     DoubleLinkList* list = createDoubleLinkList(10);
     for(int i = 0; i < 10; i++){
         insertTail(list, createNode(i, i));

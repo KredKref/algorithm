@@ -10,13 +10,7 @@
 //3  4 4  3
 
 #include <stdio.h>
-
-struct TreeNode
-{
-    int val;
-    struct TreeNode *left;
-    struct TreeNode *right;
-};
+#include "tree_node.h"
 
 /**
  * 左右子树是否对称

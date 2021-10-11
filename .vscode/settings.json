@@ -1,5 +1,6 @@
 {
     "files.associations": {
-        "tree_node.h": "c"
+        "tree_node.h": "c",
+        "string.h": "c"
     }
 }
